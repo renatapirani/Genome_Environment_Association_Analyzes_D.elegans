@@ -1,0 +1,175 @@
+
+## The number of loci caught by each filter.
+## ipyrad API location: [assembly].stats_dfs.s7_filters
+
+                           total_filters applied_order retained_loci
+total_prefiltered_loci                 0             0         46238
+filtered_by_rm_duplicates              0             0         46238
+filtered_by_max_indels                 0             0         46238
+filtered_by_max_SNPs                   3             3         46235
+filtered_by_max_shared_het           746           746         45489
+filtered_by_min_sample             35692         35692          9797
+total_filtered_loci                36441         36441          9797
+
+
+## The number of loci recovered for each Sample.
+## ipyrad API location: [assembly].stats_dfs.s7_samples
+
+                         sample_coverage
+reference                           9797
+Deleg_H-568_BeSpBr                  9109
+Deleg_H-579_BeSpBr                  9183
+Deleg_JC804_MaMgBr                  8832
+Deleg_JFT1035_VaBaBr                8957
+Deleg_MRT5820_StJuBaBr              7659
+Deleg_MRT5879_StJuBaBr              8787
+Deleg_MTR12063_LiEsBr               8618
+Deleg_MTR12145_LiEsBr               8795
+Deleg_MTR12594_CaSmEsBr             8835
+Deleg_MTR12606_CaSmEsBr             8141
+Deleg_MTR17020_BoSpBr               8959
+Deleg_MTR17021_BoSpBr               8679
+Deleg_MTR17218_JeMgBr               8561
+Deleg_MTR17562_MaMgBr               8832
+Deleg_MTR22883_DuRjBr               8396
+Deleg_UFBA7872_MsBar                5086
+Deleg_UFBA7873_MsBar                7860
+Deleg_UFRN3666_VcMgBr               9076
+Deleg_UFRN9039_SaoAlBr              8914
+Deleg_UFRN9158_EtSeBr               9133
+Deleg_UFRN9700_VaBaBr               9200
+Deleg_UFRN9705_VaBaBr               9124
+Deleg_UNESP17704_IgSpBr             9306
+Deleg_UNESP17710_IgSpBr             9455
+Deleg_UNESP21300_MoPrBr             9328
+Deleg_UNESP23214_GuPrBr             8603
+Deleg_UNESP27568_VcMgBr             9131
+Deleg_UNESP6305_IpSpBr              9350
+Deleg_UNESP6306_IpSpBr              9317
+
+
+## The number of loci for which N taxa have data.
+## ipyrad API location: [assembly].stats_dfs.s7_loci
+
+    locus_coverage  sum_coverage
+1                0             0
+2                0             0
+3                0             0
+4                0             0
+5                0             0
+6                0             0
+7                0             0
+8                0             0
+9                0             0
+10               0             0
+11               0             0
+12               0             0
+13               0             0
+14               0             0
+15               0             0
+16               0             0
+17               0             0
+18               0             0
+19               0             0
+20               0             0
+21             691           691
+22             694          1385
+23             800          2185
+24             813          2998
+25             942          3940
+26            1154          5094
+27            1325          6419
+28            1756          8175
+29            1622          9797
+30               0          9797
+
+
+The distribution of SNPs (var and pis) per locus.
+## var = Number of loci with n variable sites (pis + autapomorphies)
+## pis = Number of loci with n parsimony informative site (minor allele in >1 sample)
+## ipyrad API location: [assembly].stats_dfs.s7_snps
+## The "reference" sample is included if present unless 'exclude_reference=True'
+
+    var  sum_var   pis  sum_pis
+0    95        0   533        0
+1   264      264   987      987
+2   433     1130  1208     3403
+3   554     2792  1230     7093
+4   681     5516  1139    11649
+5   753     9281  1053    16914
+6   772    13913   870    22134
+7   746    19135   697    27013
+8   800    25535   535    31293
+9   691    31754   433    35190
+10  683    38584   356    38750
+11  579    44953   248    41478
+12  570    51793   170    43518
+13  390    56863   101    44831
+14  396    62407    72    45839
+15  275    66532    62    46769
+16  241    70388    34    47313
+17  202    73822    24    47721
+18  133    76216    19    48063
+19  138    78838    11    48272
+20  100    80838     5    48372
+21   81    82539     3    48435
+22   53    83705     0    48435
+23   46    84763     1    48458
+24   28    85435     4    48554
+25   26    86085     1    48579
+26   13    86423     1    48605
+27    8    86639     0    48605
+28    9    86891     0    48605
+29    6    87065     0    48605
+30    7    87275     0    48605
+31    4    87399     0    48605
+32    4    87527     0    48605
+33    4    87659     0    48605
+34    3    87761     0    48605
+35    2    87831     0    48605
+36    5    88011     0    48605
+37    0    88011     0    48605
+38    0    88011     0    48605
+39    0    88011     0    48605
+40    0    88011     0    48605
+41    1    88052     0    48605
+42    0    88052     0    48605
+43    1    88095     0    48605
+
+
+## Final Sample stats summary
+                         state  reads_raw  reads_passed_filter  refseq_mapped_reads  refseq_unmapped_reads  clusters_total  clusters_hidepth  hetero_est  error_est  reads_consens  loci_in_assembly
+Deleg_H-568_BeSpBr           7    1637341              1599710               522230                1077480           59971             25705    0.004143   0.002109          17133              9109
+Deleg_H-579_BeSpBr           7    2141318              2087957               684907                1403050           64605             28512    0.004703   0.002240          18800              9183
+Deleg_JC804_MaMgBr           7    1523248              1477486               493591                 983895           62955             26084    0.006301   0.002155          16853              8832
+Deleg_JFT1035_VaBaBr         7    1639208              1594457               496725                1097732           59211             25335    0.005162   0.002280          16586              8957
+Deleg_MRT5820_StJuBaBr       7     942092               906339               290723                 615616           57634             19193    0.008223   0.002357          12480              7659
+Deleg_MRT5879_StJuBaBr       7    1369135              1314427               427983                 886444           64584             25617    0.007731   0.002119          16441              8787
+Deleg_MTR12063_LiEsBr        7    1396794              1350405               452731                 897674           61547             25018    0.008004   0.002337          15924              8618
+Deleg_MTR12145_LiEsBr        7    1446182              1398357               460719                 937638           64900             25962    0.007811   0.002363          16510              8795
+Deleg_MTR12594_CaSmEsBr      7    1391959              1347243               443426                 903817           61933             26051    0.007498   0.002017          16666              8835
+Deleg_MTR12606_CaSmEsBr      7     992217               959865               317590                 642275           54880             21297    0.008261   0.002241          13774              8141
+Deleg_MTR17020_BoSpBr        7    1452352              1399688               459185                 940503           67213             24778    0.004181   0.002254          16391              8959
+Deleg_MTR17021_BoSpBr        7    1250501              1198821               385341                 813480           64225             23157    0.004996   0.002318          15246              8679
+Deleg_MTR17218_JeMgBr        7    1249458              1209080               410713                 798367           57498             23982    0.007720   0.002325          15415              8561
+Deleg_MTR17562_MaMgBr        7    1502556              1445522               469534                 975988           65112             26488    0.007175   0.002217          17008              8832
+Deleg_MTR22883_DuRjBr        7    1084159              1054166               366857                 687309           52880             21705    0.006549   0.002262          14358              8396
+Deleg_UFBA7872_MsBar         7     597280               577130               186935                 390195           46671             12410    0.004961   0.001083           8511              5086
+Deleg_UFBA7873_MsBar         7    1003753               982474               316761                 665713           48940             20754    0.004778   0.000866          14402              7860
+Deleg_UFRN3666_VcMgBr        7    1899915              1826494               602391                1224103           71880             29587    0.007018   0.002125          18759              9076
+Deleg_UFRN9039_SaoAlBr       7    2422022              2364618               769923                1594695           64981             28691    0.004010   0.002088          18704              8914
+Deleg_UFRN9158_EtSeBr        7    2482049              2434103               798572                1635531           65605             29475    0.004656   0.002121          19219              9133
+Deleg_UFRN9700_VaBaBr        7    2506803              2457418               792422                1664996           67027             30063    0.005411   0.002185          19255              9200
+Deleg_UFRN9705_VaBaBr        7    1923275              1883312               598434                1284878           62178             28215    0.005316   0.002097          18172              9124
+Deleg_UNESP17704_IgSpBr      7    1501813              1454283               483319                 970964           59279             24011    0.002346   0.002023          16239              9306
+Deleg_UNESP17710_IgSpBr      7    2236015              2182114               722688                1459426           73991             28124    0.002614   0.002026          18886              9455
+Deleg_UNESP21300_MoPrBr      7    1562589              1505351               490838                1014513           65127             24333    0.002003   0.002073          16594              9328
+Deleg_UNESP23214_GuPrBr      7    1022095               973908               329436                 644472           55089             20504    0.001641   0.002303          14148              8603
+Deleg_UNESP27568_VcMgBr      7    2172870              2109993               712171                1397822           71091             29895    0.007123   0.002175          18981              9131
+Deleg_UNESP6305_IpSpBr       7    1606041              1546376               494554                1051822           61360             25916    0.002028   0.002114          17476              9350
+Deleg_UNESP6306_IpSpBr       7    1579820              1524898               488999                1035899           66963             25318    0.002040   0.002194          17145              9317
+
+
+## Alignment matrix statistics:
+snps matrix size: (30, 88095), 15.97% missing sites.
+sequence matrix size: (30, 1480942), 17.29% missing sites.
